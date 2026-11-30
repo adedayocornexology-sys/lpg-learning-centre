@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-preview-form]').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const notice=form.querySelector('.notice');if(notice){notice.classList.add('on');notice.scrollIntoView({behavior:'smooth',block:'nearest'});}}));
